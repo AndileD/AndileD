@@ -9,12 +9,6 @@ export const Route = createFileRoute("/")({
 const CITIES = [
   "Cape Town",
   "Johannesburg",
-  "Durban",
-  "Nairobi",
-  "Lagos",
-  "Accra",
-  "Casablanca",
-  "Nairobi",
 ];
 
 function Home() {

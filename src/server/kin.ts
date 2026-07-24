@@ -54,39 +54,69 @@ export interface QuizQuestion {
 
 export const QUIZ_QUESTIONS: QuizQuestion[] = [
   {
-    key: "age_range",
-    question: "What's your age range?",
-    options: ["21–25", "26–30", "31–35", "36–40", "41+"],
-  },
-  {
-    key: "weekend_vibe",
-    question: "What's your typical weekend vibe?",
-    options: ["Outdoor adventure", "Cozy café", "Night out", "Creative workshop", "Staying in"],
+    key: "social_battery",
+    question: "What's your social battery like?",
+    options: [
+      "I recharge by being around people — the more the merrier",
+      "I like a good conversation but need quiet time too",
+      "I'm happiest in small groups with space to breathe",
+    ],
   },
   {
     key: "conversation_style",
-    question: "How do you prefer conversations?",
-    options: ["Deep dives", "Light and playful", "Group banter", "One-on-one"],
+    question: "What kind of conversation do you enjoy most?",
+    options: [
+      "Deep dives — life, meaning, ideas, the big questions",
+      "A mix — serious topics and plenty of laughs",
+      "Light and fun — I'm here to laugh and keep it easy",
+    ],
   },
   {
-    key: "looking_for",
-    question: "What are you hoping to find?",
-    options: ["New friends", "Activity buddies", "Local community", "Meaningful connections"],
+    key: "life_stage",
+    question: "What stage of life are you in?",
+    options: [
+      "Just starting out — early career, exploring the city",
+      "Building — established career, settling into routines",
+      "Established — rooted, maybe a family, career is stable",
+      "Transitioning — new city, new chapter, new anything",
+    ],
   },
   {
-    key: "topics",
-    question: "What topics excite you most?",
-    options: ["Tech & startups", "Food & drink", "Arts & culture", "Fitness & wellness", "Travel & exploration"],
+    key: "dinner_vibe",
+    question: "What's your ideal dinner vibe?",
+    options: [
+      "Casual and cosy — a neighbourhood spot with good vibes",
+      "Something with energy — a buzzy place with character",
+      "A proper night out — great food, some drinks, the whole experience",
+    ],
   },
   {
-    key: "frequency",
-    question: "How often would you want to meet up?",
-    options: ["Weekly", "Bi-weekly", "Monthly", "Whenever works"],
+    key: "social_openness",
+    question: "How do you feel about new people?",
+    options: [
+      "I love meeting strangers — bring them on",
+      "I'm open to it, but I warm up slowly",
+      "I'm here because I want to try, but it takes me a minute",
+    ],
   },
   {
-    key: "conversation_role",
-    question: "What's your conversation style?",
-    options: ["I ask lots of questions", "I love sharing stories", "I'm a good listener", "I enjoy debating ideas"],
+    key: "availability",
+    question: "What's your availability like?",
+    options: [
+      "Weekday evenings (after work)",
+      "Weekend lunches or early dinners",
+      "Super flexible — I can make most things work",
+    ],
+  },
+  {
+    key: "referral_source",
+    question: "How did you hear about Kin?",
+    options: [
+      "Friend told me",
+      "Social media (Instagram, TikTok, Twitter)",
+      "Article or newsletter",
+      "Other",
+    ],
   },
 ];
 
